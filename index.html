@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tributa.ao — Sistema Tributário Angolano explicado, simulado e aplicado</title>
+
+<meta name="description" content="Portal educativo sobre o sistema tributário angolano. IVA, Imposto Industrial, IRT, IAC, Predial, Selo, IEC e mais — com 14 simuladores, 31 módulos de aprendizagem, casos práticos resolvidos e matrizes de referência. Actualizado com o OGE 2026.">
+<meta name="keywords" content="impostos Angola, sistema tributário angolano, IVA Angola, IRT Angola, Imposto Industrial, calculadora IRT, AGT, OGE 2026, fiscalidade Angola, contabilidade Angola">
+<meta name="author" content="Tributa.ao">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#131634">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="./">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:site_name" content="Tributa.ao">
+<meta property="og:title" content="Tributa.ao — o sistema tributário angolano, explicado a sério">
+<meta property="og:description" content="Catorze figuras tributárias, catorze simuladores, dez casos resolvidos e cinco percursos de aprendizagem — do primeiro salário à declaração de uma empresa.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tributa.ao — o sistema tributário angolano, explicado a sério">
+<meta name="twitter:description" content="Do nível zero ao técnico tributário. Simuladores, casos práticos e matrizes de referência, actualizados com o OGE 2026.">
+
+<link rel="icon" href="data:image/svg%2bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23131634'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23B08415' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23B08415' stroke-width='0.8' opacity='0.55'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23146F62' stroke-width='0.8' opacity='0.6'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='%23B08415' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg%2bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23131634'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23B08415' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23B08415' stroke-width='0.8' opacity='0.55'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23146F62' stroke-width='0.8' opacity='0.6'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='%23B08415' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Tributa.ao",
+  "description": "Portal educativo interativo sobre o sistema tributário angolano, com percursos de aprendizagem, simuladores de cálculo, casos práticos resolvidos e matrizes de referência técnica.",
+  "inLanguage": "pt-AO",
+  "educationalLevel": "Do nível introdutório ao técnico especializado",
+  "learningResourceType": ["Curso", "Simulador", "Material de referência"],
+  "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": ["Estudante", "Empreendedor", "Empresário", "Contabilista", "Técnico tributário"]
+  },
+  "about": [
+    {"@type": "Thing", "name": "Sistema tributário de Angola"},
+    {"@type": "Thing", "name": "Imposto sobre o Valor Acrescentado"},
+    {"@type": "Thing", "name": "Imposto Industrial"},
+    {"@type": "Thing", "name": "Imposto sobre os Rendimentos do Trabalho"}
+  ],
+  "isAccessibleForFree": true
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<noscript>
+ <div class="nojs"><b>JavaScript desactivado.</b> Este portal precisa de JavaScript para mostrar as fichas de imposto, os simuladores e os percursos de aprendizagem. Activa o JavaScript no teu navegador e recarrega a página.</div>
+</noscript>
+
+<header>
+ <div class="wrap hdr">
+  <div class="marca"><div class="quad"><span>T</span></div><b>Tributa<span>.ao</span></b></div>
+  <nav id="nav"></nav>
+  <div class="xp">
+   <div class="lvl"><span id="lvlNome">Curioso</span><small><span id="xpNum">0</span> XP</small></div>
+   <div class="xpbar"><i id="xpBar"></i></div>
+  </div>
+ </div>
+</header>
+
+<div class="modobar">
+ <div class="wrap">
+  <span class="lb">Profundidade</span>
+  <div class="seg" id="segModo">
+   <button data-m="1">Iniciante</button>
+   <button data-m="2" aria-current="true">Profissional</button>
+   <button data-m="3">Técnico</button>
+  </div>
+  <span class="hint" id="modoHint"></span>
+ </div>
+</div>
+
+<main id="conteudo">
+
+<!-- ============ INÍCIO ============ -->
+<div class="painel on" id="p-inicio">
+ <div class="hero">
+  <div class="wrap">
+   <div class="eyebrow" style="color:#8D998F">Sistema tributário angolano · actualizado com o OGE 2026</div>
+   <h1 style="margin-top:16px">Todo o kwanza tem um caminho. <em>Aprende o dele.</em></h1>
+   <p class="sub">Catorze figuras tributárias, catorze simuladores, dez casos resolvidos e cinco percursos de aprendizagem — do primeiro salário à declaração de uma empresa. Feito para estudantes, empreendedores, empresários e curiosos.</p>
+
+   <div class="demo">
+    <div class="eyebrow" style="color:#8D998F;margin-bottom:14px">Começa por aqui</div>
+    <div class="frase">Ganho <input id="heroSal" type="text" inputmode="numeric" value="350 000" aria-label="salário mensal bruto em kwanzas"> Kz por mês.</div>
+    <div class="split" id="heroSplit"></div>
+    <div class="leg" id="heroLeg"></div>
+   </div>
+
+   <div class="atalhos">
+    <button data-ir="trilhas">Começar do zero</button>
+    <button data-ir="impostos">Ver os impostos</button>
+    <button data-ir="simuladores">Simular</button>
+    <button data-ir="calendario">Prazos do ano</button>
+    <button data-ir="quiz">Testar-me</button>
+   </div>
+  </div>
+ </div>
+
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Por onde entrar</div>
+    <h2>Escolhe o teu ponto de partida</h2>
+    <p>O mesmo sistema, explicado a alturas diferentes e visto de ângulos diferentes. Podes saltar entre percursos quando quiseres — o progresso fica guardado.</p>
+   </div>
+   <div class="grelha g3">
+    <div class="cartao"><div class="eyebrow">Percurso 1</div><h3>Curioso &amp; estudante</h3><p>O que é um imposto, como o Estado angolano se financia, e onde é que a fiscalidade te toca no dia-a-dia — sem jargão.</p></div>
+    <div class="cartao"><div class="eyebrow">Percurso 2</div><h3>Empreendedor</h3><p>Do NIF à primeira declaração: que regime te aplica, o que emites, o que entregas e quando.</p></div>
+    <div class="cartao"><div class="eyebrow">Percurso 3</div><h3>Empresário &amp; gestor</h3><p>Imposto Industrial a fundo, dedução e cativação de IVA, retenções na fonte e gestão do calendário fiscal.</p></div>
+    <div class="cartao" data-min="2"><div class="eyebrow">Percurso 4</div><h3>Técnico &amp; contabilista</h3><p>Inspecção, contencioso, não residentes, preços de transferência, reconciliações e regimes especiais.</p></div>
+    <div class="cartao"><div class="eyebrow">Percurso 5</div><h3>Fiscalidade por sector</h3><p>O mesmo sistema visto de dentro de sete actividades: comércio, restauração, construção, transportes, serviços, agricultura e organizações sem fins lucrativos.</p></div>
+   </div>
+
+   <div class="cab" style="margin-top:56px">
+    <div class="eyebrow">Progresso</div>
+    <h2>Os teus distintivos</h2>
+   </div>
+   <div class="badges" id="badges"></div>
+
+   <div class="aviso"><b>Nota importante — ler antes de usar.</b> Este portal é uma ferramenta educativa, construída a partir dos códigos fiscais angolanos e das medidas da Lei n.º 14/25, de 30 de Dezembro, que aprovou o Orçamento Geral do Estado para 2026. Serve para <b>compreender, calcular e estudar</b>. Não substitui a lei, a AGT, nem um contabilista ou advogado.<br><br>A legislação fiscal angolana é alterada quase todos os anos pela lei do Orçamento, e materiais desactualizados são a principal causa de erro. Antes de aplicar qualquer número a uma decisão real, confirma no Portal do Contribuinte (<span class="mono">portaldocontribuinte.minfin.gov.ao</span>) ou no Portal da AGT.<br><br>O separador <b>Referência → Fontes e verificação</b> indica o grau de certeza de cada matéria, lista os números que mudaram e ainda circulam errados, e sugere um método de estudo.</div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ TRILHAS ============ -->
+<div class="painel" id="p-trilhas">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Aprendizagem por níveis</div>
+    <h2>Trilhas</h2>
+    <p>Trinta e um módulos, agrupados em cinco percursos. Cada módulo termina com uma pergunta — acertar vale XP.</p>
+   </div>
+   <div class="trilhabar" id="trilhabar"></div>
+   <div id="modulos"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ IMPOSTOS ============ -->
+<div class="painel" id="p-impostos">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Enciclopédia</div>
+    <h2>Os impostos, um a um</h2>
+    <p>Catorze fichas com a mesma estrutura: quem paga, sobre o quê incide, quando nasce a obrigação, que isenções existem, a que taxa, até quando, os erros que mais custam e o que acontece se falhares.</p>
+   </div>
+   <div class="selos" id="selos"></div>
+   <div id="ficha"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ SIMULADORES ============ -->
+<div class="painel" id="p-simuladores">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Cálculo</div>
+    <h2>Simuladores</h2>
+    <p>Números reais, com os passos à vista. Cada simulador mostra a conta — não só o resultado.</p>
+   </div>
+   <div class="simgrid">
+
+    <div class="sim">
+     <h3>Salário líquido (IRT + INSS)</h3>
+     <p>Grupo A — trabalhador por conta de outrem.</p>
+     <div class="campo"><label>Salário base mensal (Kz)</label><input id="s1base" type="text" inputmode="numeric" value="350 000"></div>
+     <div class="campo"><label>Subsídio de transporte (Kz)</label><input id="s1tr" type="text" inputmode="numeric" value="0"></div>
+     <div class="campo"><label>Subsídio de alimentação (Kz)</label><input id="s1al" type="text" inputmode="numeric" value="0"></div>
+     <div class="res" id="s1res"></div>
+     <div class="nota">O IRT do Grupo A incide sobre a remuneração depois de deduzida a contribuição obrigatória de 3% para a Segurança Social. Os subsídios de transporte e de alimentação estão excluídos da tributação até 30.000 Kz cada; o excedente entra na matéria colectável.</div>
+    </div>
+
+    <div class="sim">
+     <h3>Custo real de contratar</h3>
+     <p>O que a empresa gasta por cada colaborador.</p>
+     <div class="campo"><label>Salário bruto acordado (Kz)</label><input id="s2base" type="text" inputmode="numeric" value="350 000"></div>
+     <div class="campo"><label>Meses de salário por ano</label><select id="s2meses"><option value="12">12</option><option value="14" selected>14 (com 13.º e subsídio de férias)</option></select></div>
+     <div class="res" id="s2res"></div>
+     <div class="nota">A contribuição patronal para a Segurança Social é de 8% e é encargo da empresa, somando-se ao salário. A lei proíbe a empresa de assumir o IRT do trabalhador: o imposto é sempre deduzido da remuneração dele.</div>
+    </div>
+
+    <div class="sim">
+     <h3>IVA a entregar ao Estado</h3>
+     <p>Apuramento mensal do Regime Geral.</p>
+     <div class="campo"><label>Vendas do mês, sem IVA (Kz)</label><input id="s3v" type="text" inputmode="numeric" value="10 000 000"></div>
+     <div class="campo"><label>Compras dedutíveis, sem IVA (Kz)</label><input id="s3c" type="text" inputmode="numeric" value="6 000 000"></div>
+     <div class="campo"><label>Taxa aplicável</label><select id="s3t"><option value="14">14% — taxa geral</option><option value="5">5% — equipamentos industriais (aprovação AGT)</option><option value="2">2% — Cabinda (importação e transmissão de bens)</option></select></div>
+     <div class="res" id="s3res"></div>
+     <div class="nota">Se o IVA suportado nas compras exceder o liquidado nas vendas, o saldo é crédito de imposto: reporta-se para o período seguinte ou pede-se reembolso nas condições do Código do IVA.</div>
+    </div>
+
+    <div class="sim">
+     <h3>Imposto Industrial</h3>
+     <p>Do resultado contabilístico ao imposto do exercício.</p>
+     <div class="campo"><label>Proveitos do exercício (Kz)</label><input id="s4p" type="text" inputmode="numeric" value="120 000 000"></div>
+     <div class="campo"><label>Custos aceites fiscalmente (Kz)</label><input id="s4c" type="text" inputmode="numeric" value="88 000 000"></div>
+     <div class="campo"><label>Custos não dedutíveis a acrescer (Kz)</label><input id="s4n" type="text" inputmode="numeric" value="4 000 000"></div>
+     <div class="campo"><label>Sector</label><select id="s4t"><option value="25">25% — taxa geral</option><option value="10">10% — agricultura, pecuária, pescas, silvicultura</option><option value="35">35% — banca, seguros, telecomunicações, petrolíferas angolanas</option></select></div>
+     <div class="res" id="s4res"></div>
+     <div class="nota">Os contribuintes do Regime Geral fazem ainda uma autoliquidação provisória de 2% sobre as vendas do primeiro semestre, entregue até ao último dia útil de Agosto, que depois é deduzida ao imposto final.</div>
+    </div>
+
+    <div class="sim">
+     <h3>Imposto Predial sobre arrendamento</h3>
+     <p>Para quem recebe renda de um imóvel.</p>
+     <div class="campo"><label>Renda mensal recebida (Kz)</label><input id="s5r" type="text" inputmode="numeric" value="800 000"></div>
+     <div class="res" id="s5res"></div>
+     <div class="nota">A lei presume que 40% da renda cobre despesas de manutenção e conservação, pelo que a taxa de 25% incide apenas sobre 60% do valor — uma taxa efectiva de 15% sobre a renda bruta. O inquilino com contabilidade organizada retém o imposto na fonte.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>Gross-up de retenção a não residente</h3>
+     <p>Quanto custa realmente um contrato com preço líquido garantido.</p>
+     <div class="campo"><label>Valor acordado com o fornecedor (Kz)</label><input id="s7v" type="text" inputmode="numeric" value="50 000 000"></div>
+     <div class="campo"><label>O valor acordado é…</label><select id="s7m"><option value="bruto">Bruto — a retenção sai do fornecedor</option><option value="liquido">Líquido — o fornecedor exige receber este valor</option></select></div>
+     <div class="campo"><label>Taxa de retenção</label><select id="s7t"><option value="15">15% — serviços de não residente sem estabelecimento estável</option><option value="6.5">6,5% — serviços de entidade residente</option><option value="10">10% — IAC Secção B (dividendos, royalties)</option><option value="15.01">15% — IAC Secção A (juros)</option></select></div>
+     <div class="res" id="s7res"></div>
+     <div class="nota">No preço líquido garantido, o imposto passa a ser encargo da empresa angolana. A fórmula é bruto = líquido ÷ (1 − taxa). Deve ainda avaliar-se se o encargo assumido é aceite como custo fiscal em Imposto Industrial.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>Custo total de importação</h3>
+     <p>Do valor aduaneiro ao custo final em armazém.</p>
+     <div class="campo"><label>Valor aduaneiro — mercadoria, transporte e seguro (Kz)</label><input id="s8v" type="text" inputmode="numeric" value="20 000 000"></div>
+     <div class="campo"><label>Direitos aduaneiros aplicáveis (%)</label><input id="s8d" type="text" inputmode="numeric" value="10"></div>
+     <div class="campo"><label>Imposto Especial de Consumo (%)</label><input id="s8e" type="text" inputmode="numeric" value="0"></div>
+     <div class="campo"><label>Emolumentos e taxas de serviço (%)</label><input id="s8x" type="text" inputmode="numeric" value="2"></div>
+     <div class="res" id="s8res"></div>
+     <div class="nota">A ordem de cálculo importa. Os direitos incidem sobre o valor aduaneiro; o IEC incide sobre o valor já acrescido dos direitos; e o IVA incide sobre o valor aduaneiro acrescido de direitos, IEC e demais encargos devidos na importação. O IVA é dedutível para sujeitos passivos do regime geral, os direitos e o IEC não.</div>
+    </div>
+
+    <div class="sim" data-min="3">
+     <h3>Pro rata de dedução do IVA</h3>
+     <p>Para sujeitos passivos com actividade mista.</p>
+     <div class="campo"><label>Volume de negócios de operações com direito a dedução (Kz)</label><input id="s9a" type="text" inputmode="numeric" value="70 000 000"></div>
+     <div class="campo"><label>Volume de negócios de operações isentas sem direito a dedução (Kz)</label><input id="s9b" type="text" inputmode="numeric" value="30 000 000"></div>
+     <div class="campo"><label>IVA suportado em recursos de utilização mista (Kz)</label><input id="s9c" type="text" inputmode="numeric" value="4 000 000"></div>
+     <div class="res" id="s9res"></div>
+     <div class="nota">O pro rata é uma fracção: no numerador, o volume de negócios das operações que conferem direito a dedução; no denominador, o total das operações. Arredonda-se para a unidade superior. A alternativa é a afectação real, quando é possível identificar a que operações cada recurso se destina — em regra mais vantajosa e mais defensável em inspecção.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>IRT dos Grupos B e C</h3>
+     <p>Profissionais liberais e trabalhadores independentes.</p>
+     <div class="campo"><label>Rendimento anual da actividade (Kz)</label><input id="s10r" type="text" inputmode="numeric" value="18 000 000"></div>
+     <div class="campo"><label>Situação</label><select id="s10g">
+      <option value="c1">Grupo C — facturação até 10.000.000 Kz no ano anterior</option>
+      <option value="c2">Grupo C — agricultura, silvicultura, pecuária ou pescas acima de 10.000.000 Kz</option>
+      <option value="b1">Grupo B — serviços sujeitos a retenção na fonte</option>
+     </select></div>
+     <div class="res" id="s10res"></div>
+     <div class="nota">O Grupo B abrange profissionais liberais, administradores e gerentes: as entidades com contabilidade organizada retêm 6,5% no pagamento, valor que é depois considerado no apuramento anual. Quem não tem contabilidade organizada está sujeito às regras de determinação da matéria colectável previstas no Código.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>Atraso no pagamento</h3>
+     <p>O custo de entregar imposto fora de prazo.</p>
+     <div class="campo"><label>Imposto em falta (Kz)</label><input id="s11i" type="text" inputmode="numeric" value="5 000 000"></div>
+     <div class="campo"><label>Meses de atraso (ou fracção)</label><input id="s11m" type="text" inputmode="numeric" value="6"></div>
+     <div class="campo"><label>Taxa mensal de juro aplicável (%)</label><input id="s11t" type="text" inputmode="decimal" value="1"></div>
+     <div class="campo"><label>Regularização</label><select id="s11e"><option value="1">Espontânea, dentro de 15 dias</option><option value="0">Após esse prazo ou em acção inspectiva</option></select></div>
+     <div class="res" id="s11res"></div>
+     <div class="nota">A taxa de juro deve ser confirmada junto da AGT, uma vez que é fixada por referência a indexantes que variam. Os juros de mora são devidos por cada mês ou fracção e contam-se até ao limite de cinco anos, sem juros sobre juros. O pagamento espontâneo dentro de quinze dias permite uma redução de 30% dos juros compensatórios.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>Regime Geral vs. Simplificado de IVA</h3>
+     <p>Comparação de carga efectiva entre os dois enquadramentos.</p>
+     <div class="campo"><label>Volume de negócios anual recebido (Kz)</label><input id="s12v" type="text" inputmode="numeric" value="200 000 000"></div>
+     <div class="campo"><label>Compras anuais a fornecedores do regime geral, sem IVA (Kz)</label><input id="s12c" type="text" inputmode="numeric" value="120 000 000"></div>
+     <div class="res" id="s12res"></div>
+     <div class="nota">No regime simplificado não se liquida IVA ao cliente, paga-se 7% sobre o volume de negócios recebido e só se deduz 10% do IVA suportado em compras ao regime geral — os restantes 90% tornam-se custo dedutível em Imposto Industrial, o que recupera cerca de um quarto desse valor. Quanto maior o peso das compras, mais o regime geral tende a compensar.</div>
+    </div>
+
+    <div class="sim" data-min="2">
+     <h3>Pagamento ao exterior: custo total</h3>
+     <p>Retenção na fonte, CEOC e IVA autoliquidado, somados.</p>
+     <div class="campo"><label>Valor do contrato (Kz)</label><input id="s14v" type="text" inputmode="numeric" value="60 000 000"></div>
+     <div class="campo"><label>Natureza do pagamento</label><select id="s14n">
+      <option value="15">Serviços de não residente sem estabelecimento estável — retenção 15%</option>
+      <option value="10">Royalties ou licenças — IAC 10%</option>
+      <option value="15.5">Juros — IAC 15%</option>
+      <option value="0">Sem retenção aplicável — convenção com certificado obtido antes do pagamento</option>
+     </select></div>
+     <div class="campo"><label>Quem transfere</label><select id="s14q">
+      <option value="10">Pessoa colectiva — CEOC 10%</option>
+      <option value="2.5">Pessoa singular — CEOC 2,5%</option>
+      <option value="0">Operação excluída ou isenta de CEOC</option>
+     </select></div>
+     <div class="campo"><label>Direito à dedução do IVA autoliquidado</label><select id="s14d">
+      <option value="1">Integral — a autoliquidação é neutra</option>
+      <option value="0">Sem direito — o IVA torna-se custo</option>
+     </select></div>
+     <div class="res" id="s14res"></div>
+     <div class="nota">A CEOC incide sobre o montante efectivamente transferido, ou seja, sobre o valor já líquido de retenção. As transferências de dividendos e a devolução de capitais mutuados, incluindo juros, estão excluídas do âmbito da contribuição, tal como as despesas de saúde e educação pagas directamente às instituições.</div>
+    </div>
+
+    <div class="sim" data-min="3">
+     <h3>Apuramento fiscal completo</h3>
+     <p>Do resultado contabilístico ao imposto a pagar, com correcções.</p>
+     <div class="campo"><label>Resultado líquido do exercício (Kz)</label><input id="s13r" type="text" inputmode="numeric" value="40 000 000"></div>
+     <div class="campo"><label>Despesas não documentadas (Kz)</label><input id="s13a" type="text" inputmode="numeric" value="3 000 000"></div>
+     <div class="campo"><label>Multas, coimas e juros por infracções (Kz)</label><input id="s13b" type="text" inputmode="numeric" value="800 000"></div>
+     <div class="campo"><label>Amortizações acima das taxas máximas (Kz)</label><input id="s13c" type="text" inputmode="numeric" value="1 200 000"></div>
+     <div class="campo"><label>Provisões não aceites fiscalmente (Kz)</label><input id="s13d" type="text" inputmode="numeric" value="2 000 000"></div>
+     <div class="campo"><label>Prejuízos fiscais de exercícios anteriores a deduzir (Kz)</label><input id="s13e" type="text" inputmode="numeric" value="0"></div>
+     <div class="campo"><label>Retenções de 6,5% sofridas durante o ano (Kz)</label><input id="s13f" type="text" inputmode="numeric" value="2 500 000"></div>
+     <div class="campo"><label>Pagamento provisório já efectuado em Agosto (Kz)</label><input id="s13g" type="text" inputmode="numeric" value="1 800 000"></div>
+     <div class="res" id="s13res"></div>
+     <div class="nota">Os prejuízos fiscais são dedutíveis nos exercícios seguintes, nos termos e prazos do Código do Imposto Industrial. Quando as retenções sofridas e o pagamento provisório excedem o imposto do exercício, apura-se um crédito, que se reporta ou é objecto de pedido de reembolso.</div>
+    </div>
+
+    <div class="sim">
+     <h3>Diagnóstico de regime</h3>
+     <p>Descobre em que regime o teu negócio se enquadra.</p>
+     <div class="campo"><label>Volume de negócios anual (Kz)</label><input id="s6v" type="text" inputmode="numeric" value="40 000 000"></div>
+     <div class="campo"><label>Forma jurídica</label><select id="s6f"><option value="soc">Sociedade comercial</option><option value="ind">Empresário em nome individual</option></select></div>
+     <div class="campo"><label>Sector de actividade</label><select id="s6s"><option value="geral">Comércio, indústria ou serviços</option><option value="agri">Agricultura, pecuária, pescas ou silvicultura</option><option value="esp">Banca, seguros, telecomunicações ou petróleo</option></select></div>
+     <div class="res" id="s6res"></div>
+     <div class="nota">Os limiares do IVA são o volume de negócios ou de importações do exercício anterior: abaixo de 25 milhões de Kz aplica-se o regime de exclusão; entre 25 e 350 milhões, o simplificado; a partir de 350 milhões, o regime geral. Ultrapassado um limiar durante o ano, a mudança de regime deve ser comunicada até ao final do mês seguinte.</div>
+    </div>
+
+   </div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ CALENDÁRIO ============ -->
+<div class="painel" id="p-calendario">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Obrigações</div>
+    <h2>Calendário fiscal</h2>
+    <p>O que se entrega, e quando. Filtra pelo teu perfil para esconder o que não te diz respeito.</p>
+   </div>
+   <div class="filtros" id="filtros"></div>
+   <div class="cal" id="cal"></div>
+   <div class="aviso">Quando o prazo termina em dia não útil, transita para o dia útil seguinte. Os prazos mensais correm em regra até ao último dia do mês seguinte àquele a que a obrigação respeita.</div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ QUIZ ============ -->
+<div class="painel" id="p-quiz">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Avaliação</div>
+    <h2>Quiz</h2>
+    <p>Trinta e quatro perguntas em quatro níveis. Cada resposta certa vale 10 XP e cada erro traz a explicação.</p>
+   </div>
+   <div class="filtros" id="qfiltros"></div>
+   <div class="quizbox" id="quizbox"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ GLOSSÁRIO ============ -->
+<div class="painel" id="p-glossario">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Vocabulário</div>
+    <h2>Glossário</h2>
+    <p>Os termos que aparecem nas leis, nos avisos da AGT e na boca do contabilista.</p>
+   </div>
+   <input class="busca" id="busca" placeholder="Procurar um termo…" aria-label="Procurar no glossário">
+   <div id="glossario"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ CASOS PRÁTICOS ============ -->
+<div class="painel" id="p-casos">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Aplicação</div>
+    <h2>Casos práticos resolvidos</h2>
+    <p>Dez situações reais, do processamento de uma folha de salários ao encerramento de uma empresa, resolvidas passo a passo com os lançamentos contabilísticos correspondentes.</p>
+   </div>
+   <div id="casos"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ============ REFERÊNCIA TÉCNICA ============ -->
+<div class="painel" id="p-referencia">
+ <section>
+  <div class="wrap">
+   <div class="cab">
+    <div class="eyebrow">Consulta rápida</div>
+    <h2>Referência técnica</h2>
+    <p>Onze matrizes de consulta: retenções, correcções fiscais, obrigações, prazos estruturais, contencioso, contabilização, regimes especiais, mapa dos diplomas, regime sancionatório, checklists operacionais e valores de referência.</p>
+   </div>
+   <div class="subtabs" id="subtabs"></div>
+   <div id="blocos"></div>
+  </div>
+ </section>
+</div>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <b>Tributa.ao</b>
+  <p style="margin-top:8px;max-width:66ch">Portal educativo sobre o sistema tributário angolano. Conteúdo elaborado a partir dos códigos fiscais em vigor e das medidas da Lei n.º 14/25, de 30 de Dezembro, que aprovou o Orçamento Geral do Estado para 2026.</p>
+  <p style="margin:0 0 .85em">Fontes oficiais: Portal do Contribuinte · Portal da Administração Geral Tributária · Ministério das Finanças · Diário da República · Ordem dos Contabilistas e Peritos Contabilistas de Angola.</p>
+  <p style="margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.06em">Conteúdo verificado contra fontes públicas em Agosto de 2026. Confirmar sempre a vigência antes de aplicar.</p>
+ </div>
+</footer>
+
+<button id="aoTopo" type="button" aria-label="Voltar ao topo" title="Voltar ao topo">
+ <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M12 5l-7 7h4v7h6v-7h4z" fill="currentColor"/></svg>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
